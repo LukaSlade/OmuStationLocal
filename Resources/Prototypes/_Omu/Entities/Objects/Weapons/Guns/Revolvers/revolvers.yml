@@ -203,3 +203,37 @@
       path: /Audio/Weapons/Guns/MagIn/revolver_magin.ogg
   - type: StealTarget
     stealGroup: OfficerHandgun
+
+- type: entity
+  name: Inspector 2, Electric Boogaloo
+  parent: [BaseWeaponRevolver, BaseCommandContraband]
+  id: WeaponRevolverInspector2
+  description: A hefty beast of a revolver. Chambered in .30 LRM. Rips through the troublemaker infront of you, the fridge behind them, and through a couple panels of drywall just for good measure. That darned station is YOURS, mister cowboy!
+  components:
+  - type: Sprite
+    sprite: _Goobstation/Objects/Weapons/Guns/Revolvers/inspector.rsi
+  - type: Clothing
+    sprite: _Goobstation/Objects/Weapons/Guns/Revolvers/inspector.rsi
+  - type: Item
+    storedOffset: 0,-2
+  - type: Gun
+    minAngle: 1
+    maxAngle: 20
+    angleIncrease: 10
+    angleDecay: 5
+    selectedMode: SemiAuto
+    fireRate: 1.5
+    availableModes:
+    - SemiAuto
+    soundGunshot:
+      path: /Audio/_Omu/Weapons/heavyrevolverfire.ogg
+  - type: RevolverAmmoProvider
+    capacity: 5
+    chambers: [ True, True, True, True, True ]
+    ammoSlots: [ null, null, null, null, null ]
+    whitelist:
+      tags:
+        - CartridgeLongRifle
+    proto: CartridgeLongRifle
+  - type: StealTarget
+    stealGroup: WeaponEnergyGunLawbringer
