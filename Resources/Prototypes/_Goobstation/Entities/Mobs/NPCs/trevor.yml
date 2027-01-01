@@ -16,6 +16,8 @@
     renderOver: East, SouthEast, South, SouthWest, West
   - type: Strap
     position: Stand
+  - type: Vehicle
+    renderOver: None
   - type: WaddleAnimation
   - type: MobThresholds
     thresholds:
